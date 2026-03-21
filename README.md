@@ -1,67 +1,91 @@
-# Customer Behavior & Marketing Analytics
+#  Customer Behavior Analysis
 
-## Project Overview
+##  Overview
+This project analyzes customer behavior across different stages of an e-commerce platform, including customer journey, engagement, and product performance.
 
-This project analyzes customer behavior and marketing performance using Python and data analysis techniques.
-The objective is to identify patterns in customer engagement, understand product performance, and analyze the customer journey to generate actionable marketing insights.
-
-This project demonstrates skills in **data cleaning, exploratory data analysis, customer segmentation, and visualization** using Python.
+The goal is to identify drop-off points, understand customer retention, and evaluate marketing effectiveness.
 
 ---
 
-## Tools & Technologies
-
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Jupyter Notebook
+##  Tools & Technologies
+- Python (Pandas, Matplotlib)
+- SQL (MySQL)
+- Jupyter Notebook
 
 ---
 
-## Dataset Description
-
-The analysis uses three datasets:
-
-**customers.csv**
-Contains customer demographic information such as customer ID, location, and other attributes.
-
-**customer_journey.csv**
-Tracks the stages customers go through during the purchasing process and identifies drop-off points.
-
-**customer_reviews.csv**
-Contains product reviews and ratings provided by customers.
+##  Dataset
+The project uses multiple datasets:
+- Customers
+- Customer Journey
+- Products
+- Customer Reviews
+- Geography
+- Engagement Data
 
 ---
 
-## Key Analysis Performed
+##  Analysis Performed
 
-* Customer Segmentation Analysis
-* Product Performance Analysis
-* Customer Journey Funnel Analysis
-* Customer Review Sentiment Trends
+### 1. Customer Journey Analysis
+Analyzed how users move through different stages (homepage → product page → checkout).
+
+### 2. Drop-off Analysis
+Identified where users leave the platform by comparing stage-wise user counts.
+
+### 3. Product Performance
+Evaluated product ratings to identify top-performing products.
+
+### 4. Customer Demographics
+Analyzed customer distribution across countries.
+
+### 5. Marketing Engagement
+Examined content types used in marketing campaigns.
+
+### 6. Customer Retention
+Identified repeat vs one-time customers.
 
 ---
 
-## Key Insights
-
-* Identified different customer segments based on behavior and engagement patterns.
-* Analyzed customer journey stages to detect major drop-off points.
-* Evaluated product review patterns to understand customer satisfaction.
-* Generated insights that could help improve marketing strategies and customer retention.
+##  Key Insights
+- High drop-off observed at the checkout stage
+- Certain content types are more frequently used in marketing
+- Customer retention is low (majority are one-time buyers)
+- Some regions have higher customer concentration
 
 ---
 
-## Project Structure
+##  SQL Analysis
+Performed SQL queries for:
+- Funnel analysis
+- Drop-off calculation
+- Customer retention
+- Customer demographics
 
-```
-marketing_analysis.ipynb   → Main analysis notebook  
-customers.csv              → Customer dataset  
-customer_journey.csv       → Customer journey dataset  
-customer_reviews.csv       → Customer reviews dataset  
-README.md                  → Project documentation  
-```
+---
 
+## ▶ How to Run
 
+### Python
+1. Open `customer_behavior_analysis.ipynb`
+2. Run all cells
 
+### SQL
+1. Create database in MySQL
+2. Import CSV files into tables
+3. Run queries from `analysis_queries.sql`
+
+---
+
+##  Project Structure
+├── data/
+├── notebooks/
+│ └── customer_behavior_analysis.ipynb
+├── sql/
+│ └── analysis_queries.sql
+└── README.md
+
+---
+
+##  Conclusion
+This project demonstrates end-to-end data analysis using Python and SQL, providing insights into customer behavior and business performance.
